@@ -1,0 +1,10 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+data/X.npy
+data/y.npy
+data/malicious_phish.csv
+data/clean_dataset.csv
+*.egg-info/
+.env
